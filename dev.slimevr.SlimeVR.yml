@@ -17,6 +17,8 @@ finish-args:
   - --socket=wayland
   # Needed for audio
   - --socket=pulseaudio
+  # Needed for tray icon
+  - --talk-name=org.kde.StatusNotifierWatcher
   # Add JRE bin on path
   - --env=PATH=/app/jre/bin:/usr/bin:/app/bin
   - --env=JAVA_HOME=/app/jre
